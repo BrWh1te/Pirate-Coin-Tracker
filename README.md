@@ -8,6 +8,10 @@
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 ![Mode](https://img.shields.io/badge/Mode-Offline-green)
 
+
+[![Download](https://img.shields.io/badge/Скачать-Pirate_Coin_Tracker_v1.0.0-DAA520?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/BrWh1te/Pirate-Coin-Tracker/releases/download/v1.0.0/PirateCoinTracker_Ready.zip)
+
+
 ## О проекте
 
 Pirate Coin Tracker — настольное приложение для автоматизированного анализа игровых реплеев Fortnite, сбора статистических данных и расчёта вероятностей.
